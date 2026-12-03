@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SauceDemo Chained Assignment Suite" verbose="1">
+
+    <test name="Chained SauceDemo Tests" preserve-order="true">
+        <classes>
+            <class name="assignments.SauceDemoTest">
+                <methods>
+                    <include name="tc01_loginWithTextboxAndButton"/>
+                    <include name="tc02_sortProductsDropdown"/>
+                    <include name="tc03_addProductToCart"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>
